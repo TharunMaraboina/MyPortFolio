@@ -51,7 +51,7 @@ const About = () => {
 
           <div className="relative h-64 md:h-[400px] w-full rounded-2xl overflow-hidden shadow-lg border border-white/10 group">
              {/* Using API generated dev abstract img */}
-             <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Code setup" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
+             <img src="/DSC07523.JPG" alt="Tharun Maraboina Portrait" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
              <div className="absolute inset-0 bg-gradient-to-t from-[#0f0c29]/90 to-transparent"></div>
           </div>
         </motion.div>

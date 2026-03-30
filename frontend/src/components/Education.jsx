@@ -25,21 +25,15 @@ const timelineData = [
   }
 ];
 
-const achievements = [
-  "150+ LeetCode problems solved.",
-  "Top 10 Finalist in National Hackathon 2024.",
-  "Data Structures & Algorithms Certification.",
-  "JavaScript & Modern Web Bootcamp Graduate.",
-  "Generative AI Certification."
-];
+
 
 const Education = () => {
   return (
-    <section id="education" className="relative w-full py-24 min-h-screen">
-      <div className="max-w-[1200px] w-full px-4 mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16">
+    <section id="education" className="relative w-full py-24 min-h-screen flex items-center">
+      <div className="max-w-[800px] w-full px-4 mx-auto">
         
         {/* Education Timeline */}
-        <div>
+        <div className="w-full">
             <motion.div 
                 initial={{ opacity: 0, x: -50 }}
                 whileInView={{ opacity: 1, x: 0 }}
@@ -88,41 +82,7 @@ const Education = () => {
             </div>
         </div>
 
-        {/* Achievements Section */}
-        <div>
-             <motion.div 
-                initial={{ opacity: 0, x: 50 }}
-                whileInView={{ opacity: 1, x: 0 }}
-                viewport={{ once: true, margin: "-100px" }}
-                transition={{ duration: 0.8 }}
-                className="mb-12 lg:text-right flex flex-col items-start lg:items-end"
-            >
-                <h2 className="text-4xl md:text-5xl font-bold font-[Outfit] text-gradient">
-                    Achievements
-                </h2>
-                <div className="w-48 h-1 bg-gradient-to-l from-[var(--color-neon-magenta)] to-[var(--color-neon-amber)] mt-4 rounded-full"></div>
-            </motion.div>
 
-            <div className="space-y-6">
-                {achievements.map((acc, index) => (
-                    <motion.div
-                        key={index}
-                        initial={{ opacity: 0, scale: 0.9 }}
-                        whileInView={{ opacity: 1, scale: 1 }}
-                        viewport={{ once: true }}
-                        transition={{ duration: 0.5, delay: index * 0.15 }}
-                        className="glass p-6 rounded-xl flex items-center space-x-4 border border-white/5 hover:border-[var(--color-neon-magenta)] hover:shadow-[0_0_20px_rgba(255,0,255,0.3)] transition-all duration-300 group"
-                    >
-                        <div className="w-12 h-12 flex items-center justify-center rounded-full bg-white/5 group-hover:bg-gradient-to-tr from-[var(--color-neon-purple)] to-[var(--color-neon-amber)] transition-colors">
-                           <span className="text-xl">🏆</span>
-                        </div>
-                        <p className="text-gray-300 font-medium md:text-lg group-hover:text-white transition-colors">
-                            {acc}
-                        </p>
-                    </motion.div>
-                ))}
-            </div>
-        </div>
 
       </div>
     </section>

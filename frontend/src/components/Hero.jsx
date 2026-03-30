@@ -102,7 +102,7 @@ const Hero = () => {
                             className="relative w-full h-full glass-card rounded-3xl overflow-hidden border-2 border-white/10 flex items-center justify-center p-2"
                         >
                             <img 
-                                src="https://ui-avatars.com/api/?name=Maraboina+Tharun&background=random&size=512&font-size=0.33" 
+                                src="/DSC07523.JPG" 
                                 alt="Maraboina Tharun" 
                                 className="w-full h-full object-cover rounded-2xl"
                             />

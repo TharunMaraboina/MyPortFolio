@@ -1,6 +1,7 @@
 import Contact from '../models/Contact.js';
 import nodemailer from 'nodemailer';
 
+
 export const sendContactMessage = async (req, res) => {
     try {
         const { name, email, message } = req.body;
